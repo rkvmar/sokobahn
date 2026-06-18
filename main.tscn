@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://depkrf2rogn8g"]
+
+[ext_resource type="PackedScene" uid="uid://dm53vstuucunc" path="res://board.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cs2rgo34ffuqc" path="res://player.tscn" id="2_h2yge"]
+
+[node name="main" type="Node2D" unique_id=1171430718]
+
+[node name="board" parent="." unique_id=283073480 instance=ExtResource("1_0xm2m")]
+
+[node name="player" parent="." unique_id=1599400156 instance=ExtResource("2_h2yge")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=58908340]
+anchor_mode = 0
+zoom = Vector2(5, 5)
